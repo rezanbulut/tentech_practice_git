@@ -1,3 +1,4 @@
 my first git project
 Tentech
 Tentecch2
+I added this by myself 
